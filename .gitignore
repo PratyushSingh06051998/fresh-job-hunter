@@ -1,0 +1,8 @@
+.DS_Store
+# personal data: never commit these
+job-profile.md
+job-tracker*
+*.docx
+*.pdf
+*.xlsx
+*.csv
