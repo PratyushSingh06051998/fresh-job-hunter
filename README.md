@@ -61,6 +61,21 @@ flowchart TD
 | `I'm done with the tabs, continue` | finishes the applications that were waiting |
 
 Your number is a **limit, not a target**. Ask for 20 on a day with 8 good matches and you get 8. Start with 3 to 5 to see how it works.
+If you give no number, it asks the first time and uses 10 after that. "Fresh" means posted in the last 24 hours to 7 days unless you say otherwise.
+
+## Where it looks
+
+- **Job boards:** Indeed, Naukri, Instahyre, Foundit, Cutshort, Hirist, Wellfound, Glassdoor and Shine, or the ones you name. LinkedIn only if
+  you turn it on.
+- **Company career pages:** 8 to 10 companies per run that are likely to hire for your role in your places.
+
+## What it will not do
+
+- **Guess.** Pay, notice period, visa status, experience and skills come from your answers. If you have not answered it, it asks.
+- **Overwrite** something you already typed into a form.
+- **Apply twice.** It checks the tracker before each application.
+- **Sign you up for extras.** It ticks only the consent boxes an application needs, not marketing, "follow company" or job alerts.
+- **Call it sent too early.** An application counts only when the confirmation has been seen.
 
 ## When it waits for you
 
@@ -71,7 +86,7 @@ job in a new one, so one blocked form never holds up the rest.
 |---|---|---|
 | Password or new account | fills the ordinary fields, leaves the password empty | type the password |
 | CAPTCHA, one-time code | does not touch it | solve it |
-| Resume upload from your computer | leaves the tab at the upload | choose the file |
+| Resume upload from your computer | leaves the tab at the upload, unless the site can take it from your Google Drive | choose the file |
 | A question you have not answered before | collects it and asks at the end | answer once, it is remembered |
 | Payment, bank or ID details | stops and warns you | usually: walk away |
 
@@ -142,6 +157,9 @@ exact about role and location. If you reach your limit, continue later with "con
 - **`job-profile.md`** holds your answers and **`job-tracker.csv`** what was sent, both in your folder. Without a folder, Claude can offer
   to keep your answers in its memory instead.
 
+The tracker has the date, company, role, job ID, source, location, posted date, link, status and notes. Status is *Applied*, *Needs you* or
+*Skipped*, with the reason. Prefer Excel? Ask for `.xlsx`.
+
 ## Make it yours
 
 Open `job-profile.md` and change any answer. Or say it: *"never apply to staffing agencies"*, *"add this company's career page"*, *"always let me
@@ -166,6 +184,13 @@ press submit"*. To change the rules for good, edit `SKILL.md`. The default board
 | It cannot act on a site | Allow that site in the extension's permissions. |
 | It asks the questions again | You started in another folder. Go back to the one with `job-profile.md`. |
 | Very few matches | Widen locations, or the window: "up to 14 days old". |
+
+## Update or remove
+
+- **Claude Code:** `git -C ~/.claude/skills/fresh-job-hunter pull` updates it. To remove it: `rm -rf ~/.claude/skills/fresh-job-hunter`
+- **Claude app:** remove the old upload under your plugins, then upload the new ZIP.
+
+Your answers and tracker are in your own job folder, so neither step touches them.
 
 ## License
 
