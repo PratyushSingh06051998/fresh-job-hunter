@@ -14,12 +14,12 @@ If Claude in Chrome is not connected, say so, point to the README's setup sectio
 Look for `job-profile.md` in the working folder, then in memory. If there is one, use it and ask nothing that it answers.
 On first use, ask for everything below in one go, not one by one:
 
-- **Search:** resume file, target roles, seniority, years per main skill, locations or remote, job boards, deal-breakers, freshness window
+- **Search:** resume file, target roles in order of priority, roles never to list, seniority, years per main skill, locations or remote, job boards, deal-breakers, freshness window
   (default 24 hours to 7 days).
 - **Work:** current employer, notice period, current and expected pay (or "ask me each time").
-- **Eligibility:** citizenship, country of residence, right to work there, whether sponsorship is needed, non-competes, employers they
+- **Eligibility:** citizenship, country of residence, right to work there and the type of document that proves it (never its number), whether sponsorship is needed, non-competes, employers they
   worked for before.
-- **Contact and links:** name, email, phone, address and postal code, LinkedIn, website, GitHub.
+- **Contact and links:** name, email, phone, address and postal code, LinkedIn, website or portfolio, GitHub.
 - **Education:** college, degree, subject, start and end year. **Languages** and fluency.
 - **AI tools:** a short true answer about what they use at work.
 - **Voluntary diversity fields:** gender, pronouns, ethnicity, religion, disability, armed forces. Say these are optional and that "prefer
@@ -39,12 +39,14 @@ The number is a ceiling. Never lower the bar to reach it; report "7 real matches
   LinkedIn only as chosen. Newest first, 24-hour filter where there is one.
 - A board that is not signed in: search it signed out and note it. Never ask for or type a password or a code.
 - Company career pages directly: 8 to 10 companies per run that plausibly hire this role in these places.
+- First-choice roles first. Second-choice roles only when there are not enough of those to reach the number asked for.
 - Record title, company, job ID, source, location, posted date, pay if shown, apply link, years required.
 
 ## 4. Fit gate, before a job is listed
 Open the full job page and read the requirements. Keep it only if all are true: the main skills match the resume, the years and level fit,
 the location fits, pay is plausible for the expectation, no deal-breaker applies, and it is open and inside the freshness window on the
 page itself. Drop dead, stale and duplicate listings and count them. Never list a job that has not been read.
+When the board's text is thin or old, confirm on the company's own career page that the job is still open.
 
 ## 5. One list, one go-ahead
 Show one table: company, role, location, posted date, source, years required, why it fits, any gap. Ask once: "Apply to all of these, or
